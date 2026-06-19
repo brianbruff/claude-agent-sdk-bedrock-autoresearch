@@ -1,0 +1,14 @@
+[project]
+name = "claude-agent-sdk-bedrock-autoresearch"
+version = "0.1.0"
+description = "Sample: Claude Agent SDK on AWS Bedrock with a generate / run-many / judge autoresearch loop"
+requires-python = ">=3.10"
+dependencies = [
+    # Pin a recent version — older releases can hang after init when routed
+    # through Bedrock (see README "Gotchas").
+    "claude-agent-sdk>=0.1.0",
+    # Load AWS profile / region / model config from a local .env file.
+    "python-dotenv>=1.2.2",
+    # Terminal syntax highlighting and colored output.
+    "rich>=13.0.0",
+]
